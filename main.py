@@ -19,7 +19,7 @@ import os
 ENTRY = (
     "Check-in weighed my luggage at nine kilos and checkout weighed it at "
     "nineteen, and the staff called this gravity and smiled. "
-    "Would not return."
+    "Would not return to this planet."
 )
 
 
